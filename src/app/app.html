@@ -1,33 +1,30 @@
-<div class="container">
+<header>
 
-  <h1>Céline EquiTech Services</h1>
+  <div class="header-brand">
 
-  <p>Palefrenière • Groom</p>
+    <img
+      src="images/logo_general.png"
+      alt="Céline EquiTech Services"
+      class="logo">
 
-  <p>Assistante informatique</p>
-
-  <p>Développeuse Full Stack Java • Spring Boot • Angular</p>
-
-  <div class="card">
-
-    <h2>Bienvenue</h2>
-
-    <div class="badges">
-      <span>Java</span>
-      <span>Spring Boot</span>
-      <span>Angular</span>
-      <span>PostgreSQL</span>
-      <span>API REST</span>
+    <div class="title-block">
+      <h1>Céline EquiTech Services</h1>
+      <p>
+        Services équins • Assistance informatique • Développement d'applications
+      </p>
     </div>
-
-    <p class="warning">
-      🚧 Site en construction
-    </p>
-
-    <p>
-      Des exemples de réalisations et des démonstrations d'applications seront prochainement disponibles.
-    </p>
 
   </div>
 
-</div>
+  <nav>
+    <a routerLink="/">Accueil</a>
+    <a routerLink="/services-equins">Services équins</a>
+    <a routerLink="/assistance-informatique">Assistance informatique</a>
+    <a routerLink="/developpement">Développement</a>
+    <a routerLink="/contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <router-outlet></router-outlet>
+</main>

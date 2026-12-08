@@ -1,0 +1,68 @@
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px;
+  text-align: center;
+  color: #4A3B31;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.slogan {
+  font-size: 1.4rem;
+  color: #6B5A4F;
+}
+
+.intro {
+  margin-top: 20px;
+  margin-bottom: 50px;
+}
+
+.cards {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 320px;
+  background: #ECE6DC;
+  border-radius: 20px;
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+.icon {
+  font-size: 3rem;
+}
+
+.card h2 {
+  margin-top: 15px;
+}
+
+.card p {
+  min-height: 80px;
+}
+
+.card button {
+  background: #8B6B4A;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #705338;
+}
+
+.construction {
+  margin-top: 40px;
+  color: #B8860B;
+  font-weight: bold;
+}

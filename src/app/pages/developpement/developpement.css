@@ -1,0 +1,73 @@
+.page {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px;
+  color: #4A3B31;
+}
+
+.page h1 {
+  text-align: center;
+  font-size: 3.5rem;
+  color: #4A3B31;
+  margin-bottom: 20px;
+}
+
+.intro {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+}
+
+.bloc {
+  background: #ECE6DC;
+  border-radius: 20px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.badges span {
+  display: inline-block;
+  background: #8B6B4A;
+  color: white;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 20px;
+}
+
+.coming-soon {
+  color: #B8860B;
+  font-weight: bold;
+}
+
+h2 {
+  color: #6B5A4F;
+  margin-bottom: 15px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.hero-logo {
+  width: 200px;
+  height: auto;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  margin-top: 0;
+  font-size: 3rem;
+  color: #4A3B31;
+  line-height: 1.1;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+}
