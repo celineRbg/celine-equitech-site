@@ -64,20 +64,3 @@ footer {
 footer p {
   margin: 4px 0;
 }
-
-.quick-contact {
-  text-align: center;
-  color: #6B5A4F;
-  font-size: 0.9rem;
-  margin: 10px 0 0 0;
-}
-
-.quick-contact a {
-  color: #8B6B4A;
-  font-weight: 600;
-  text-decoration: underline;
-}
-
-.quick-contact a:hover {
-  color: #705338;
-}
