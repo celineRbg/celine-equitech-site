@@ -15,11 +15,7 @@
 }
 
 .entete {
-    display: grid;
-    grid-template-columns: 200px 1fr;
-    gap: 10px;
     align-items: center;
-    margin-bottom: 20px;
 }
 
 .entete h1 {
@@ -34,6 +30,7 @@
 
 .entete-text {
   max-width: 90%;
+  text-align: left;
 }
 
 .entete-text h1 {
@@ -44,15 +41,6 @@
 
 .entete-text p {
   font-size: 1.2rem;
-}
-
-.entete-logo {
-    text-align: center;
-}
-
-.entete-logo img {
-    width: 150px;
-    height: auto;
 }
 
 .intro {
