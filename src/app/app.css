@@ -1,8 +1,10 @@
 .header-brand {
-  max-width: 1200px;
+  max-width: 100%;
   margin: auto;
   display: flex;
   align-items: center;
+  justify-content: center;
+
   gap: 30px;
   padding: 15px 20px;
   background: #ECE6DC;
@@ -42,3 +44,40 @@ nav a:hover {
   text-decoration: underline;
 }
 
+
+.construction {
+  margin-top: 5px;
+  color: #B8860B;
+  font-weight: bold;
+  text-align: center;
+}
+
+footer {
+  background: #4A3B31;
+  color: white;
+  text-align: center;
+  padding: 8px;
+  margin-top: 5px;
+  font-size: 0.7rem;
+}
+
+footer p {
+  margin: 4px 0;
+}
+
+.quick-contact {
+  text-align: center;
+  color: #6B5A4F;
+  font-size: 0.9rem;
+  margin: 10px 0 0 0;
+}
+
+.quick-contact a {
+  color: #8B6B4A;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.quick-contact a:hover {
+  color: #705338;
+}

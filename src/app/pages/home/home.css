@@ -1,13 +1,13 @@
 .container {
-  max-width: 1200px;
+  max-width: 100%;
   margin: auto;
-  padding: 40px;
+  padding: 10px;
   text-align: center;
   color: #4A3B31;
 }
 
 h1 {
-  font-size: 3rem;
+  font-size: 2.5rem;
   margin-bottom: 10px;
 }
 
@@ -17,8 +17,7 @@ h1 {
 }
 
 .intro {
-  margin-top: 20px;
-  margin-bottom: 50px;
+  margin: 20px;
 }
 
 .cards {
@@ -29,26 +28,33 @@ h1 {
 }
 
 .card {
-  width: 320px;
+  width: 400px;
   background: #ECE6DC;
   border-radius: 20px;
-  padding: 25px;
+  padding: 20px;
   box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
 }
 
 .icon {
-  font-size: 3rem;
+  font-size: 2rem;
 }
 
 .card h2 {
-  margin-top: 15px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 10px;
+  margin-bottom: 10px;
 }
 
 .card p {
-  min-height: 80px;
+  min-height: 60px;
+  flex-grow: 1;
 }
 
 .card button {
+  margin-top: 10px;
   background: #8B6B4A;
   color: white;
   border: none;
@@ -59,10 +65,4 @@ h1 {
 
 .card button:hover {
   background: #705338;
-}
-
-.construction {
-  margin-top: 40px;
-  color: #B8860B;
-  font-weight: bold;
 }

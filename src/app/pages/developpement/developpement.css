@@ -71,3 +71,21 @@ h2 {
 .hero-text p {
   font-size: 1.2rem;
 }
+
+links {
+  margin-top: 20px;
+}
+
+.links a {
+  display: inline-block;
+  margin-right: 15px;
+  padding: 10px 20px;
+  background: #8B6B4A;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+.links a:hover {
+  background: #705338;
+}
