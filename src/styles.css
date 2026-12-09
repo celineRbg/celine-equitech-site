@@ -5,7 +5,6 @@
 .page {
     max-width: 100%;
     margin: auto;
-    padding: 10px;
 }
 
 .page h1 {
@@ -16,8 +15,11 @@
 }
 
 .entete {
-    text-align: center;
-    margin-bottom: 40px;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 20px;
 }
 
 .entete h1 {
@@ -45,7 +47,21 @@
 }
 
 .entete-logo {
-  width: 180px;
+    text-align: center;
+}
+
+.entete-logo img {
+    width: 150px;
+    height: auto;
+}
+
+.intro {
+    text-align: center;
+    font-size: 1rem;
+    color: #4A3B31;
+    line-height: 1.5;
+    max-width: 100%;
+    margin: 0 auto 20px auto;
 }
 
 .grid-3 {
