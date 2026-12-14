@@ -9,10 +9,43 @@ import { Router, RouterLink } from '@angular/router';
 })
 export class SiteHeader {
 
-  router = inject(Router);
+  private router = inject(Router);
 
-  get currentRoute(): string {
-    return this.router.url;
+  private pageConfig = {
+    '/': {
+      title: 'Céline EquiTech Services',
+      subtitle: 'Services équins • Assistance informatique • Développement d’applications',
+      logo: 'images/logo_general.png'
+    },
+
+    '/services-equins': {
+      title: 'Services équins',
+      subtitle: 'Soins, grooming et assistance auprès des chevaux',
+      logo: 'images/logo_equin.png'
+    },
+
+    '/assistance-informatique': {
+      title: 'Assistance informatique',
+      subtitle: 'Accompagnement numérique et aide aux démarches en ligne',
+      logo: 'images/logo_info.png'
+    },
+
+    '/developpement': {
+      title: 'Développement d’applications',
+      subtitle: 'Java • Spring Boot • Angular',
+      logo: 'images/logo_dev.png'
+    },
+
+    '/contact': {
+      title: 'Contact',
+      subtitle: 'Échangeons sur votre projet ou votre besoin',
+      logo: 'images/logo_general.png'
+    }
+  };
+
+  get page() {
+    return this.pageConfig[this.router.url as keyof typeof this.pageConfig]
+      ?? this.pageConfig['/'];
   }
 
 }
