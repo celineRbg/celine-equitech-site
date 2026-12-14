@@ -1,0 +1,78 @@
+<header>
+
+  <div class="header-brand">
+
+    <img
+      src="images/logo_general.png"
+      alt="Céline EquiTech Services"
+      class="logo">
+
+    <div class="title-block">
+
+      <h1>
+  @switch (currentRoute) {
+
+    @case ('/services-equins') {
+      Services équins
+    }
+
+    @case ('/assistance-informatique') {
+      Assistance informatique
+    }
+
+    @case ('/developpement') {
+      Développement d'applications
+    }
+
+    @case ('/contact') {
+      Contact
+    }
+
+    @default {
+      Céline EquiTech Services
+    }
+
+  }
+</h1>
+
+      <p>
+
+  @switch (currentRoute) {
+
+    @case ('/services-equins') {
+      Soins, grooming et assistance auprès des chevaux
+    }
+
+    @case ('/assistance-informatique') {
+      Accompagnement numérique et aide aux démarches en ligne
+    }
+
+    @case ('/developpement') {
+      Développement Java, Spring Boot et Angular
+    }
+
+    @case ('/contact') {
+      Échangeons sur votre besoin
+    }
+
+    @default {
+      Services équins • Assistance informatique • Développement d'applications
+    }
+
+  }
+
+</p>
+
+    </div>
+
+  </div>
+
+  <nav>
+    <a routerLink="/">Accueil</a>
+    <a routerLink="/services-equins">Services équins</a>
+    <a routerLink="/assistance-informatique">Assistance informatique</a>
+    <a routerLink="/developpement">Développement</a>
+    <a routerLink="/contact">Contact</a>
+  </nav>
+
+</header>

@@ -1,48 +1,6 @@
-.header-brand {
-  max-width: 100%;
-  margin: auto;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 
-  gap: 30px;
-  padding: 15px 20px;
-  background: #ECE6DC;
-  border-bottom: 3px solid #8B6B4A;
-}
 
-.logo {
-  width: 120px;
-  flex-shrink: 0;
-}
 
-.title-block h1 {
-  margin: 0;
-  font-size: 3rem;
-  line-height: 1.1;
-}
-
-.title-block p {
-  margin-top: 10px;
-  font-size: 1.1rem;
-}
-
-nav {
-  background: #8B6B4A;
-  padding: 15px;
-  text-align: center;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 0 15px;
-  font-weight: bold;
-}
-
-nav a:hover {
-  text-decoration: underline;
-}
 
 
 .construction {
