@@ -8,10 +8,6 @@
 
 }
 
-.intro {
-  margin: 3rem auto 3rem auto;
-}
-
 .full-width {
   grid-column: 1 / -1;
 }

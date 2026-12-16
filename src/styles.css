@@ -13,7 +13,7 @@
     color: #4A3B31;
     line-height: 1.5;
     max-width: 75%;
-    margin: 0 auto 20px auto;
+  margin: 1rem auto 2rem auto;
 }
 
 .grid-3 {
@@ -34,7 +34,7 @@
   background: #ECE6DC;
   border-radius: 20px;
   padding: 25px;
-  margin-bottom: 25px;
+  margin: 25px;
 }
 
 .bloc h2 {
