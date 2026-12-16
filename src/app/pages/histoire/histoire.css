@@ -1,0 +1,31 @@
+.story-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 1.5rem;
+    max-width: 1400px;
+  margin: auto;
+    align-items: stretch;
+
+}
+
+.intro {
+  margin: 3rem auto 3rem auto;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.bloc {
+  display: flex;
+  flex-direction: column;
+}
+
+.bloc p {
+  text-align: justify;
+  line-height: 1.7;
+}
+
+.bloc h2 {
+  margin-bottom: 1rem;
+}

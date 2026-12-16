@@ -40,6 +40,12 @@ export class SiteHeader {
       title: 'Contact',
       subtitle: 'Échangeons sur votre projet ou votre besoin',
       logo: 'images/logo_general.png'
+    },
+
+    '/histoire': {
+      title: 'Histoire',
+      subtitle: 'Du monde équestre au développement logiciel, un parcours guidé par la passion et l\'envie d\'accompagner.',
+      logo: 'images/logo_general.png'
     }
   };
 
