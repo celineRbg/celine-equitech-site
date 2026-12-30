@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://celine-equitech-services.netlify.app/sitemap.xml
