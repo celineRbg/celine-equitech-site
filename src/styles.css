@@ -79,3 +79,51 @@
 .quick-contact a:hover {
   color: #705338;
 }
+/* --- Correctifs responsive et boutons d'action (30/12/2026) --- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img, video, iframe { max-width: 100%; height: auto; }
+
+a[href^="tel:"], a[href^="mailto:"] {
+  overflow-wrap: anywhere;
+}
+
+.grid-3 > *, .grid-2 > * { min-width: 0; }
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.actions .btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 12px 20px;
+  background: #8B6B4A;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+.actions .btn:hover { background: #705338; }
+
+@media (max-width: 900px) {
+  .grid-3 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .grid-2 { grid-template-columns: 1fr; }
+  .intro { max-width: 100%; padding: 0 10px; }
+  .bloc { padding: 18px; }
+  .actions .btn { justify-content: center; width: 100%; }
+}

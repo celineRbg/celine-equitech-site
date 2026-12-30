@@ -9,3 +9,4 @@ a:hover {
 .coordonnees p {
     margin-bottom: 12px;
 }
+.coordonnees { overflow-wrap: anywhere; }

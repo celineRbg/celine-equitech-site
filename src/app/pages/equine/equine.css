@@ -7,3 +7,15 @@
   padding: 0;
   margin: 1rem 0 0;
 }
+
+.about-me {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #c9bfb1;
+}
+
+.about-me p {
+    text-align: justify;
+    line-height: 1.5;
+}
+
